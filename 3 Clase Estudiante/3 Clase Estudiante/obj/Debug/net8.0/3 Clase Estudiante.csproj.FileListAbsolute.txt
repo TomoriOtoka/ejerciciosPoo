@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\bin\Debug\net8.0\3 Clase Estudiante.exe
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\bin\Debug\net8.0\3 Clase Estudiante.deps.json
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\bin\Debug\net8.0\3 Clase Estudiante.runtimeconfig.json
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\bin\Debug\net8.0\3 Clase Estudiante.dll
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\bin\Debug\net8.0\3 Clase Estudiante.pdb
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.dll
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\refint\3 Clase Estudiante.dll
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.pdb
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\3 Clase Estudiante.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\3 Clase Estudiante\3 Clase Estudiante\obj\Debug\net8.0\ref\3 Clase Estudiante.dll

@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\bin\Debug\net8.0\1 Clase Persona.exe
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\bin\Debug\net8.0\1 Clase Persona.deps.json
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\bin\Debug\net8.0\1 Clase Persona.runtimeconfig.json
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\bin\Debug\net8.0\1 Clase Persona.dll
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\bin\Debug\net8.0\1 Clase Persona.pdb
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.dll
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\refint\1 Clase Persona.dll
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.pdb
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\1 Clase Persona.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\1 Clase Persona\1 Clase Persona\obj\Debug\net8.0\ref\1 Clase Persona.dll

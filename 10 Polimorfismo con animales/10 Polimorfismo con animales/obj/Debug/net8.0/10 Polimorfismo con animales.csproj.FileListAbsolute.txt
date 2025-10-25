@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\bin\Debug\net8.0\10 Polimorfismo con animales.exe
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\bin\Debug\net8.0\10 Polimorfismo con animales.deps.json
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\bin\Debug\net8.0\10 Polimorfismo con animales.runtimeconfig.json
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\bin\Debug\net8.0\10 Polimorfismo con animales.dll
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\bin\Debug\net8.0\10 Polimorfismo con animales.pdb
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.dll
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\refint\10 Polimorfismo con animales.dll
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.pdb
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\10 Polimorfismo con animales.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\10 Polimorfismo con animales\10 Polimorfismo con animales\obj\Debug\net8.0\ref\10 Polimorfismo con animales.dll

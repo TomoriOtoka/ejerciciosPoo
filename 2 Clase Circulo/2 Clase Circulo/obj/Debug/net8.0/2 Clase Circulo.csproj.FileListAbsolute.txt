@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\bin\Debug\net8.0\2 Clase Circulo.exe
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\bin\Debug\net8.0\2 Clase Circulo.deps.json
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\bin\Debug\net8.0\2 Clase Circulo.runtimeconfig.json
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\bin\Debug\net8.0\2 Clase Circulo.dll
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\bin\Debug\net8.0\2 Clase Circulo.pdb
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.dll
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\refint\2 Clase Circulo.dll
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.pdb
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\2 Clase Circulo.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\2 Clase Circulo\2 Clase Circulo\obj\Debug\net8.0\ref\2 Clase Circulo.dll

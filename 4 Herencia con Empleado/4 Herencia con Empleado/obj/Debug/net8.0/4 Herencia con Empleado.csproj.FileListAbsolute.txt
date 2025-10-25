@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\bin\Debug\net8.0\4 Herencia con Empleado.exe
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\bin\Debug\net8.0\4 Herencia con Empleado.deps.json
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\bin\Debug\net8.0\4 Herencia con Empleado.runtimeconfig.json
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\bin\Debug\net8.0\4 Herencia con Empleado.dll
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\bin\Debug\net8.0\4 Herencia con Empleado.pdb
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.dll
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\refint\4 Herencia con Empleado.dll
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.pdb
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\4 Herencia con Empleado.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\4 Herencia con Empleado\4 Herencia con Empleado\obj\Debug\net8.0\ref\4 Herencia con Empleado.dll

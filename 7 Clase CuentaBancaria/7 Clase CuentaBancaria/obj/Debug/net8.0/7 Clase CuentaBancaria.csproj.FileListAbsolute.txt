@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\bin\Debug\net8.0\7 Clase CuentaBancaria.exe
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\bin\Debug\net8.0\7 Clase CuentaBancaria.deps.json
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\bin\Debug\net8.0\7 Clase CuentaBancaria.runtimeconfig.json
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\bin\Debug\net8.0\7 Clase CuentaBancaria.dll
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\bin\Debug\net8.0\7 Clase CuentaBancaria.pdb
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.dll
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\refint\7 Clase CuentaBancaria.dll
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.pdb
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\7 Clase CuentaBancaria.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\7 Clase CuentaBancaria\7 Clase CuentaBancaria\obj\Debug\net8.0\ref\7 Clase CuentaBancaria.dll

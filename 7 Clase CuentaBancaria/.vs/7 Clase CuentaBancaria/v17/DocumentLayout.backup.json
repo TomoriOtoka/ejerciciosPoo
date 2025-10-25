@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VICTUS\\Desktop\\7 Clase CuentaBancaria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B716B924-C21B-4CAB-B809-59B23BF5BD2B}|7 Clase CuentaBancaria\\7 Clase CuentaBancaria.csproj|c:\\users\\victus\\desktop\\7 clase cuentabancaria\\7 clase cuentabancaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B716B924-C21B-4CAB-B809-59B23BF5BD2B}|7 Clase CuentaBancaria\\7 Clase CuentaBancaria.csproj|solutionrelative:7 clase cuentabancaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\7 Clase CuentaBancaria\\7 Clase CuentaBancaria\\Program.cs",
+              "RelativeDocumentMoniker": "7 Clase CuentaBancaria\\Program.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\7 Clase CuentaBancaria\\7 Clase CuentaBancaria\\Program.cs*",
+              "RelativeToolTip": "7 Clase CuentaBancaria\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:20:03.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

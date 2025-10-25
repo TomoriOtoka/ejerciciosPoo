@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\bin\Debug\net8.0\6 Sobrecarga de métodos.exe
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\bin\Debug\net8.0\6 Sobrecarga de métodos.deps.json
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\bin\Debug\net8.0\6 Sobrecarga de métodos.runtimeconfig.json
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\bin\Debug\net8.0\6 Sobrecarga de métodos.dll
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\bin\Debug\net8.0\6 Sobrecarga de métodos.pdb
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.dll
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\refint\6 Sobrecarga de métodos.dll
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.pdb
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\6 Sobrecarga de métodos.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\6 Sobrecarga de métodos\6 Sobrecarga de métodos\obj\Debug\net8.0\ref\6 Sobrecarga de métodos.dll

@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\bin\Debug\net8.0\8 Clase Vehículo y Auto.exe
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\bin\Debug\net8.0\8 Clase Vehículo y Auto.deps.json
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\bin\Debug\net8.0\8 Clase Vehículo y Auto.runtimeconfig.json
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\bin\Debug\net8.0\8 Clase Vehículo y Auto.dll
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\bin\Debug\net8.0\8 Clase Vehículo y Auto.pdb
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.dll
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\refint\8 Clase Vehículo y Auto.dll
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.pdb
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\8 Clase Vehículo y Auto.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\8 Clase Vehículo y Auto\8 Clase Vehículo y Auto\obj\Debug\net8.0\ref\8 Clase Vehículo y Auto.dll

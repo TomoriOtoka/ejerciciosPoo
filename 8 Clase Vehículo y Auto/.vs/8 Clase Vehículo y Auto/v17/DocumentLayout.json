@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VICTUS\\Desktop\\8 Clase Veh\u00EDculo y Auto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC23FF4-7638-4EF9-8EC3-DDFD5D0930A3}|8 Clase Veh\u00EDculo y Auto\\8 Clase Veh\u00EDculo y Auto.csproj|c:\\users\\victus\\desktop\\8 clase veh\u00EDculo y auto\\8 clase veh\u00EDculo y auto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC23FF4-7638-4EF9-8EC3-DDFD5D0930A3}|8 Clase Veh\u00EDculo y Auto\\8 Clase Veh\u00EDculo y Auto.csproj|solutionrelative:8 clase veh\u00EDculo y auto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VICTUS\\Desktop\\8 Clase Veh\u00EDculo y Auto\\8 Clase Veh\u00EDculo y Auto\\Program.cs",
+              "RelativeDocumentMoniker": "8 Clase Veh\u00EDculo y Auto\\Program.cs",
+              "ToolTip": "C:\\Users\\VICTUS\\Desktop\\8 Clase Veh\u00EDculo y Auto\\8 Clase Veh\u00EDculo y Auto\\Program.cs",
+              "RelativeToolTip": "8 Clase Veh\u00EDculo y Auto\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:24:41.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

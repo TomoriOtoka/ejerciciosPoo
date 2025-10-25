@@ -1,0 +1,14 @@
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\bin\Debug\net8.0\5 Clase Rectángulo.exe
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\bin\Debug\net8.0\5 Clase Rectángulo.deps.json
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\bin\Debug\net8.0\5 Clase Rectángulo.runtimeconfig.json
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\bin\Debug\net8.0\5 Clase Rectángulo.dll
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\bin\Debug\net8.0\5 Clase Rectángulo.pdb
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.dll
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\refint\5 Clase Rectángulo.dll
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.pdb
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\5 Clase Rectángulo.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\5 Clase Rectángulo\5 Clase Rectángulo\obj\Debug\net8.0\ref\5 Clase Rectángulo.dll
